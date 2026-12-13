@@ -1,6 +1,6 @@
 # Hướng dẫn bật đăng nhập và đưa web lên mạng
 
-Làm một lần, mất khoảng 20 phút. Mọi bước đều miễn phí (gói Spark của Firebase, gói Free của Netlify). Cô chỉ cần một tài khoản Gmail.
+Làm một lần, mất khoảng 20 phút. Mọi bước đều miễn phí (gói Spark của Firebase, gói Hobby của Vercel). Cô chỉ cần một tài khoản Gmail.
 
 Sau khi xong:
 
@@ -42,29 +42,32 @@ Giao diện Firebase chủ yếu bằng tiếng Anh, nên dưới đây ghi tên
 
    Mã cấu hình này không phải mật khẩu. Nó được phép công khai trên web; dữ liệu được bảo vệ bằng `firestore.rules` ở bước 3.
 
-## Bước 5. Đưa website lên mạng bằng Netlify
+## Bước 5. Đưa website lên mạng bằng Vercel
 
-1. Mở <https://app.netlify.com/signup>, chọn **Sign up with GitHub**, đăng nhập GitHub và đồng ý cấp quyền.
-2. Bấm **Add new project** (hoặc **Add new site**) > **Import an existing project** > **GitHub**.
-3. Chọn kho **Tieng-Anh-Co-Thuy**. Nếu không thấy, bấm **Configure the Netlify app on GitHub** và cho phép Netlify đọc kho này.
-4. Branch to deploy: **main**. Các ô build để trống. Bấm **Deploy**.
-5. Sau khoảng một phút, Netlify cho một địa chỉ dạng `ten-ngau-nhien.netlify.app`. Có thể đổi tên ở **Project configuration** > **Change project name**, ví dụ `tienganhcothuy.netlify.app`.
+Website của cô hiện ở địa chỉ <https://thuyedu.vercel.app>. Nếu cần làm lại từ đầu:
 
-Từ giờ, mỗi lần kho GitHub thay đổi (nhánh main), Netlify tự cập nhật website.
+1. Mở <https://vercel.com/signup>, chọn **Continue with GitHub**, đăng nhập GitHub và đồng ý cấp quyền.
+2. Bấm **Add New…** > **Project**. Ở danh sách kho GitHub, bấm **Import** cạnh **Tieng-Anh-Co-Thuy**. Nếu không thấy kho, bấm **Adjust GitHub App Permissions** và cho phép Vercel đọc kho này.
+3. Framework Preset để **Other**, các ô build để trống. Bấm **Deploy**.
+4. Sau khoảng một phút sẽ có địa chỉ dạng `ten-du-an.vercel.app`. Muốn đổi tên: vào dự án > **Settings** > **Domains**.
+
+Từ giờ, mỗi lần nhánh `main` trên GitHub thay đổi, Vercel tự cập nhật website.
+
+(Dùng Netlify cũng được: <https://app.netlify.com>, **Add new project** > **Import an existing project** > GitHub, chọn kho, bấm **Deploy**.)
 
 ## Bước 6. Cho phép địa chỉ web được đăng nhập
 
 1. Quay lại Firebase > **Authentication** > tab **Settings** > **Authorized domains**.
-2. Bấm **Add domain**, nhập địa chỉ Netlify của cô, ví dụ `tienganhcothuy.netlify.app` (không có `https://`). Bấm **Add**.
+2. Bấm **Add domain**, nhập `thuyedu.vercel.app` (không có `https://`). Bấm **Add**.
 
-Thiếu bước này thì học sinh bấm đăng nhập sẽ báo lỗi.
+Thiếu bước này thì học sinh bấm đăng nhập sẽ báo lỗi. Nếu sau này đổi sang địa chỉ khác, nhớ thêm địa chỉ đó vào đây.
 
 ## Bước 7. Tạo tài khoản cho học sinh
 
-1. Mở `https://<địa-chỉ-của-cô>.netlify.app/quan-ly.html`, đăng nhập bằng email và mật khẩu cô giáo.
+1. Mở <https://thuyedu.vercel.app/quan-ly.html>, đăng nhập bằng email và mật khẩu cô giáo.
 2. Thêm từng em, hoặc dán cả danh sách lớp vào ô "Thêm cả lớp một lần" (mỗi dòng: `Họ và tên ; Lớp`, có thể dán thẳng hai cột từ Excel).
 3. Web tự đặt tên đăng nhập (ví dụ `anhnm.6a1`) và mật khẩu 6 số. Cô chép bảng kết quả để phát cho học sinh: mật khẩu chỉ hiện một lần.
-4. Học sinh mở `https://<địa-chỉ-của-cô>.netlify.app`, nhập tên đăng nhập và mật khẩu là vào học.
+4. Học sinh mở <https://thuyedu.vercel.app>, nhập tên đăng nhập và mật khẩu là vào học.
 
 Bảng "Danh sách học sinh" cho thấy số bài đã làm, điểm cao nhất từng bài kiểm tra và lần học gần nhất. Nút "Tải file Excel (CSV)" tải điểm về máy.
 
