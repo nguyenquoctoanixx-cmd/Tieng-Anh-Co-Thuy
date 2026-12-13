@@ -81,11 +81,19 @@
   /* ---------- Loại câu hỏi ---------- */
   const kind = it => it.o ? 'mc' : it.tf ? 'tf' : 'k';
   const gradable = it => kind(it) !== 'k' || plain(it.k).split(/\s+/).length <= 4;
+  /* 'Hue is farther / further from Ha Noi' -> chấp nhận cả hai câu đầy đủ */
+  const wordAlts = k => {
+    const i = k.search(/\s*\/\s*/); if (i < 0) return [];
+    const m = k.slice(i).match(/^\s*\/\s*/), left = k.slice(0, i), right = k.slice(i + m[0].length);
+    const a = left + right.replace(/^\S+/, ''), b = left.replace(/\S+$/, '') + right;
+    return [a, b, ...wordAlts(a), ...wordAlts(b)].slice(0, 16);
+  };
   const keyOK = (it, val) => {
     const v = norm(val); if (!v) return false;
     const k = plain(it.k);
-    const alts = [k, ...k.split(/\s*(?:\/|\bor\b|;)\s*/), (k.split(/=>|→/)[1] || '')].map(norm).filter(Boolean);
-    return alts.includes(v);
+    const alts = [k, ...k.split(/\s*(?:\/|\bor\b|;)\s*/), (k.split(/=>|→/)[1] || ''), ...wordAlts(k)].map(norm).filter(Boolean);
+    const loose = x => x.replace(/\s+[–-]\s+/g, ' ').replace(/[,]/g, '');
+    return alts.includes(v) || alts.map(loose).includes(loose(v));
   };
 
 
