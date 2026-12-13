@@ -1,0 +1,20 @@
+rules_version = '2';
+// Quy tắc bảo mật cho Firestore. Dán toàn bộ nội dung này vào Firebase > Firestore Database > Rules.
+// Đổi email ở dòng TEACHER cho trùng với teacherEmail trong js/firebase-config.js (viết chữ thường).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isTeacher() {
+      return request.auth != null && request.auth.token.email == 'email-cua-co@gmail.com'; // TEACHER
+    }
+    function isStudent(u) {
+      return request.auth != null && request.auth.token.email == u + '@hocsinh.thuyedu.local';
+    }
+    // Mỗi học sinh một hồ sơ: hocsinh/<tên đăng nhập>. Chỉ cô giáo tạo, sửa, xoá được hồ sơ.
+    match /hocsinh/{u} {
+      allow read: if isTeacher() || isStudent(u);
+      allow create, update, delete: if isTeacher();
+      // Học sinh chỉ được ghi tiến độ học vào hồ sơ cô đã tạo cho mình, không tự tạo hồ sơ mới.
+      allow update: if isStudent(u) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['progress', 'updated']);
+    }
+  }
+}

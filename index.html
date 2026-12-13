@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Anh Cô Thùy</title>
+<link rel="icon" href="images/logo-icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Tiếng Anh Cô Thùy: website ôn tập tiếng Anh theo bộ sách Global Success cho lớp 3 đến 12. Học sinh chọn lớp trên giá sách, mở từng Unit để học từ vựng có phiên âm, ngữ âm, ngữ pháp, làm bài tập theo dạng và bài kiểm tra 15 phút, cùng đề giữa kỳ và cuối kỳ có đếm giờ và chấm điểm. Giao diện tông hồng nhạt tươi tắn với tranh minh họa cho từng chủ đề.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">
+    <img src="images/logo-icon.svg" alt="" width="38" height="38">
+    <span class="bname"><span>Tiếng Anh <b>Cô Thùy</b></span><small>Thuy Edu · Unleashing your potential</small></span>
+  </a>
+  <nav id="crumbs" aria-label="Vị trí"></nav>
+  <div id="who"></div>
+</header>
+<section id="login" class="login" hidden>
+  <form class="lcard" autocomplete="on">
+    <img src="images/logo-doc.svg" alt="Thuy Edu, Unleashing your potential" width="180" height="124">
+    <h1>Tiếng Anh Cô Thùy</h1>
+    <p>Em đăng nhập bằng tài khoản cô giáo đã cấp nhé.</p>
+    <label>Tên đăng nhập<input name="u" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+    <label>Mật khẩu<input name="p" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Vào học</button>
+    <p class="msg" role="status" aria-live="polite"></p>
+    <p class="hint">Quên mật khẩu? Em nhắn cô giáo để được cấp lại.</p>
+  </form>
+</section>
+<main id="app">
+  <p class="loading">Đang tải bài học…</p>
+</main>
+<footer class="foot">
+  <p><img class="footlogo" src="images/logo-doc.svg" alt="Thuy Edu, Unleashing your potential" width="150" height="103"></p>
+  <p>Tiếng Anh Cô Thùy · bản demo. Bài tập lớp 6, 7, 8 (Unit 1–6) và lớp 11 lấy từ tài liệu ôn tập HK1 do giáo viên biên soạn, đã soát chính tả theo tiếng Anh Anh. Phần tóm tắt ngữ pháp, từ vựng mẫu và lớp 4 do website tự biên soạn theo chủ đề từng Unit của bộ sách Tiếng Anh Global Success (NXB Giáo dục Việt Nam).</p>
+</footer>
+<script src="data/grades.js"></script>
+<script src="data/grade4.js"></script>
+<script src="data/grade6.js"></script>
+<script src="data/grade7.js"></script>
+<script src="data/grade8.js"></script>
+<script src="data/grade11.js"></script>
+<script src="data/dict.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>

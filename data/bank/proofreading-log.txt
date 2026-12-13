@@ -1,0 +1,146 @@
+721	(?:_____[ ]*){2,} → _____ 
+61	favorite → favourite
+29	neighborhood → neighbourhood
+23	colorful → colourful
+19	suncream → sun cream
+18	traveling → travelling
+18	behavior → behaviour
+18	honor → honour
+16	center → centre
+15	neighbors → neighbours
+14	snorkeling → snorkelling
+13	behaviors → behaviours
+12	secondhand → second-hand
+12	livable → liveable
+11	Math → Maths
+10	Mom → Mum
+10	neighborhoods → neighbourhoods
+10	color → colour
+9	practicing → practising
+9	counselor → counsellor
+9	theater → theatre
+8	mom → mum
+8	neighbor → neighbour
+8	centers → centres
+8	math → maths
+8	cozy → cosy
+8	dollhouse → doll's house
+7	colors → colours
+6	labor → labour
+6	specialty → speciality
+6	dollhouses → dolls' houses
+5	behavioral → behavioural
+5	favor → favour
+5	travelers → travellers
+5	\bReall the following → Read the following
+5	enroll → enrol
+5	bookstore → bookshop
+4	kilometers → kilometres
+4	buildup → build-up
+4	flavor → flavour
+4	odorless → odourless
+4	Center → Centre
+4	enrollment → enrolment
+4	sidewalk → pavement
+4	skillful → skilful
+4	chili → chilli
+3	flavors → flavours
+3	liters → litres
+3	fiber → fibre
+3	defense → defence
+3	traveled → travelled
+3	Traveling → Travelling
+3	skillfully → skilfully
+3	jewelry → jewellery
+2	Snorkeling → Snorkelling
+2	checkups → check-ups
+2	eatting → eating
+2	honored → honoured
+2	counselors → counsellors
+2	skepticism → scepticism
+2	sidewalks → pavements
+2	analyze → analyse
+2	Defense → Defence
+2	Travelers → Travellers
+2	favored → favoured
+2	rumors → rumours
+2	modeling → modelling
+2	practiced → practised
+2	Neighborhood → Neighbourhood
+2	colorfully → colourfully
+2	Fiber → Fibre
+2	humor → humour
+2	marvelous → marvellous
+1	airplanes → aeroplanes
+1	imperiled → imperilled
+1	flashlights → torches
+1	defenses → defences
+1	aging → ageing
+1	analyzed → analysed
+1	Behavioral → Behavioural
+1	moms → mums
+1	Knockoff → Knock-off
+1	sroadways → roadways
+1	Skeptical → Sceptical
+1	honoring → honouring
+1	Honoring → Honouring
+1	Analyzes → Analyses
+1	flavorful → flavourful
+1	hotweather → hot weather
+1	governmentsn → governments
+1	gasses → gases
+1	vapor → vapour
+1	fueling → fuelling
+1	catalyze → catalyse
+1	cleanup → clean-up
+1	specialties → specialities
+1	delicated → delicate
+1	reenactments → re-enactments
+1	vacationers → holidaymakers
+1	countrics → countries
+1	amphitheater → amphitheatre
+1	Traveler → Traveller
+1	counseling → counselling
+1	rigors → rigours
+1	repaiding → repaid
+1	soloving → solving
+1	instills → instils
+1	analyzing → analysing
+1	neighboring → neighbouring
+1	offenses → offences
+1	offense → offence
+1	nonstop → non-stop
+1	instill → instil
+1	\bIt[’']s difficult calculation → It's a difficult calculation
+1	schoolbag → school bag
+1	\bbelieves that do (_+) regularly → believes that doing \1 regularly
+1	\bform Monday → from Monday
+1	favorites → favourites
+1	grandmom → grandma
+1	Favorite → Favourite
+1	talkig → talking
+1	freeway → motorway
+1	foront → front
+1	adress → address
+1	Dollhouse → Doll's house
+1	colored → coloured
+1	Chili → Chilli
+1	marvelously → marvellously
+1	writting → writing
+1	largesf → largest
+1	judget → judged
+1	ehopstick → chopstick
+1	ehopstickes → chopsticks
+1	senven → seven
+1	kimoleters → kilometres
+1	pajamas → pyjamas
+1	worshiper → worshipper
+1	fingermails → fingernails
+1	\bclose(?:t)? in meaning to the original → closest in meaning to the original
+1	sentece → sentence
+1	flashlight → torch
+1	fulfill → fulfil
+1	worshiping → worshipping
+1	\bsthto spend → sth / to spend
+1	hardworking → hard-working
+1	\bcityrural area → city / rural area

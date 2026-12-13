@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản lý lớp · Tiếng Anh Cô Thùy</title>
+<link rel="icon" href="images/logo-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/quanly.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">
+    <img src="images/logo-icon.svg" alt="" width="38" height="38">
+    <span class="bname"><span>Tiếng Anh <b>Cô Thùy</b></span><small>Trang quản lý của cô giáo</small></span>
+  </a>
+  <div id="who"></div>
+</header>
+
+<section id="login" class="login" hidden>
+  <form class="lcard">
+    <img src="images/logo-doc.svg" alt="Thuy Edu, Unleashing your potential" width="180" height="124">
+    <h1>Quản lý lớp</h1>
+    <p>Dành cho cô giáo. Đăng nhập bằng email của cô.</p>
+    <label>Email<input name="u" type="email" autocomplete="username" required></label>
+    <label>Mật khẩu<input name="p" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Đăng nhập</button>
+    <p class="msg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<main id="ql" class="ql" hidden>
+  <section class="qcard">
+    <h2>Thêm một học sinh</h2>
+    <form id="one" class="grid">
+      <label>Họ và tên<input name="ten" required placeholder="Nguyễn Minh Anh"></label>
+      <label>Lớp<input name="lop" required placeholder="6A1"></label>
+      <label>Tên đăng nhập<input name="u" required placeholder="minhanh.6a1" autocapitalize="none" spellcheck="false"></label>
+      <label>Mật khẩu<input name="p" required minlength="6" placeholder="ít nhất 6 ký tự"></label>
+      <button type="submit">Tạo tài khoản</button>
+    </form>
+    <p class="note">Tên đăng nhập gồm chữ thường không dấu, số, dấu chấm hoặc gạch ngang, 3–30 ký tự. Bỏ trống thì web tự tạo từ họ tên.</p>
+  </section>
+
+  <section class="qcard">
+    <h2>Thêm cả lớp một lần</h2>
+    <p class="note">Mỗi dòng một học sinh: <code>Họ và tên ; Lớp ; tên đăng nhập ; mật khẩu</code>. Có thể bỏ trống tên đăng nhập và mật khẩu, web sẽ tự tạo. Có thể dán thẳng từ Excel (2–4 cột).</p>
+    <textarea id="bulk" rows="7" placeholder="Nguyễn Minh Anh ; 6A1&#10;Trần Bảo Ngọc ; 6A1 ; ngoc.6a1 ; 123456"></textarea>
+    <button id="bulkgo" class="tbtn strong" type="button">Tạo các tài khoản</button>
+    <div id="made"></div>
+  </section>
+
+  <section class="qcard">
+    <div class="rowhead"><h2>Danh sách học sinh</h2>
+      <label class="inline">Lọc theo lớp <select id="flt"><option value="">Tất cả</option></select></label>
+      <button id="reload" class="tbtn" type="button">Tải lại</button>
+      <button id="csv" class="tbtn" type="button">Tải file Excel (CSV)</button></div>
+    <div class="scroll"><table class="qt" id="list"><tbody><tr><td>Đang tải…</td></tr></tbody></table></div>
+    <p class="note">Quên mật khẩu: học sinh không tự đổi được. Cô vào Firebase, mục Authentication, xoá tài khoản đó, rồi tạo lại ở đây với cùng tên đăng nhập. Điểm và tiến độ cũ vẫn giữ nguyên.</p>
+  </section>
+</main>
+
+<script src="data/grades.js"></script>
+<script src="js/firebase-config.js"></script>
+<script type="module" src="js/quanly.js"></script>
+</body>
+</html>
