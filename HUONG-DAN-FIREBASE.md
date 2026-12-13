@@ -29,7 +29,7 @@ Giao diện Firebase chủ yếu bằng tiếng Anh, nên dưới đây ghi tên
 2. Chọn **Standard edition** nếu được hỏi. Vị trí (Location) chọn **asia-southeast1 (Singapore)** cho nhanh, bấm **Next**.
 3. Chọn **Start in production mode**, bấm **Create**.
 4. Khi cơ sở dữ liệu đã tạo xong, mở tab **Rules**. Xoá hết chữ trong ô, rồi dán toàn bộ nội dung file `firestore.rules` trong kho này vào.
-5. Tìm dòng có chữ `email-cua-co@gmail.com` và thay bằng email cô vừa tạo ở bước 2 (viết chữ thường). Bấm **Publish**.
+5. Kiểm tra dòng có chữ `// TEACHER`: email ở đó phải đúng là email cô vừa tạo ở bước 2 (viết chữ thường). Bấm **Publish**.
 
 ## Bước 4. Lấy mã cấu hình cho website
 
