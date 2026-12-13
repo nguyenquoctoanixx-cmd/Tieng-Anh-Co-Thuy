@@ -1,25 +1,25 @@
-721	(?:_____[ ]*){2,} → _____ 
+436	(?:_____[ ]*){2,} → _____ 
 61	favorite → favourite
 29	neighborhood → neighbourhood
 23	colorful → colourful
+20	behavior → behaviour
+19	traveling → travelling
 19	suncream → sun cream
-18	traveling → travelling
-18	behavior → behaviour
 18	honor → honour
 16	center → centre
+15	Mom → Mum
+15	behaviors → behaviours
 15	neighbors → neighbours
 14	snorkeling → snorkelling
-13	behaviors → behaviours
 12	secondhand → second-hand
 12	livable → liveable
 11	Math → Maths
-10	Mom → Mum
 10	neighborhoods → neighbourhoods
 10	color → colour
 9	practicing → practising
+9	mom → mum
 9	counselor → counsellor
 9	theater → theatre
-8	mom → mum
 8	neighbor → neighbour
 8	centers → centres
 8	math → maths
@@ -80,6 +80,7 @@
 1	Behavioral → Behavioural
 1	moms → mums
 1	Knockoff → Knock-off
+1	analog → analogue
 1	sroadways → roadways
 1	Skeptical → Sceptical
 1	honoring → honouring
@@ -141,6 +142,7 @@
 1	flashlight → torch
 1	fulfill → fulfil
 1	worshiping → worshipping
+1	organiztions → organisations
 1	\bsthto spend → sth / to spend
 1	hardworking → hard-working
 1	\bcityrural area → city / rural area

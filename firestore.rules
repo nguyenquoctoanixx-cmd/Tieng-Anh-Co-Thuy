@@ -1,10 +1,10 @@
 rules_version = '2';
 // Quy tắc bảo mật cho Firestore. Dán toàn bộ nội dung này vào Firebase > Firestore Database > Rules.
-// Đổi email ở dòng TEACHER cho trùng với teacherEmail trong js/firebase-config.js (viết chữ thường).
+// Email ở dòng TEACHER phải trùng với teacherEmail trong js/firebase-config.js (viết chữ thường).
 service cloud.firestore {
   match /databases/{database}/documents {
     function isTeacher() {
-      return request.auth != null && request.auth.token.email == 'email-cua-co@gmail.com'; // TEACHER
+      return request.auth != null && request.auth.token.email == 'thuyntt.bluestars@gmail.com'; // TEACHER
     }
     function isStudent(u) {
       return request.auth != null && request.auth.token.email == u + '@hocsinh.thuyedu.local';
